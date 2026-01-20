@@ -6,5 +6,5 @@ print("hello world");
 class person {
 String name;
 int? age;
-person({name,age});
+person ({ required this.name , this.age});
 }
